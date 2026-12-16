@@ -1,4 +1,4 @@
-const CACHE = "raven-check-202612160546";
+const CACHE = "raven-check-202612161951";
 const FILES = ["./", "index.html", "xlsx.full.min.js", "manifest.webmanifest", "apple-touch-icon.png", "icon-192.png", "icon-512.png",
   "tesseract.min.js", "worker.min.js", "tesseract-core-lstm.wasm.js", "tesseract-core-simd-lstm.wasm.js", "eng.traineddata.gz"];
 // Fetch fresh copies (never the browser's short-term cache) when a new version installs.
